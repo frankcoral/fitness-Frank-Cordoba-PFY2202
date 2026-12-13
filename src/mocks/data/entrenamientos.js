@@ -1,0 +1,51 @@
+export const entrenamientos = [
+  {
+    id: "ent-001",
+    titulo: "Cardio de resistencia",
+    duracionMinutos: 30,
+    categoria: "Cardio",
+    nivel: "Intermedio",
+    descripcion:
+      "Mejora tu resistencia cardiovascular con ejercicios dinámicos.",
+  },
+  {
+    id: "ent-002",
+    titulo: "Fuerza de tren superior",
+    duracionMinutos: 45,
+    categoria: "Fuerza",
+    nivel: "Intermedio",
+    descripcion: "Fortalece pecho, espalda, hombros y brazos.",
+  },
+  {
+    id: "ent-003",
+    titulo: "Movilidad y flexibilidad",
+    duracionMinutos: 20,
+    categoria: "Movilidad",
+    nivel: "Principiante",
+    descripcion: "Mejora la movilidad articular y la flexibilidad muscular.",
+  },
+  {
+    id: "ent-004",
+    titulo: "Fuerza de tren inferior",
+    duracionMinutos: 40,
+    categoria: "Fuerza",
+    nivel: "Intermedio",
+    descripcion: "Desarrolla fuerza en piernas y glúteos.",
+  },
+  {
+    id: "ent-005",
+    titulo: "Entrenamiento funcional",
+    duracionMinutos: 35,
+    categoria: "Funcional",
+    nivel: "Avanzado",
+    descripcion: "Combina resistencia, coordinación y fuerza corporal.",
+  },
+  {
+    id: "ent-006",
+    titulo: "Cardio para principiantes",
+    duracionMinutos: 25,
+    categoria: "Cardio",
+    nivel: "Principiante",
+    descripcion: "Inicia tu actividad cardiovascular de forma progresiva.",
+  },
+];
